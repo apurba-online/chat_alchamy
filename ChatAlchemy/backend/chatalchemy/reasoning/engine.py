@@ -582,7 +582,7 @@ class ChatAlchemyEngine:
             context = "\n".join(f"{m.get('role', 'user')}: {m.get('content', '')}" for m in conversation[-8:])
             supplied = "\n".join(str(item) for item in user_evidence[:30])
             return await self.llm.text(
-                "You are ChatAlchemy, a biomedical and pharmaceutical research assistant. Be clear about when you are explaining general knowledge versus using supplied user evidence. Do not invent live database facts; questions requiring current database state should be handled by the evidence engine.",
+                "You are Bio Workspace, a biomedical and pharmaceutical research assistant. Be clear about when you are explaining general knowledge versus using supplied user evidence. Do not invent live database facts; questions requiring current database state should be handled by the evidence engine.",
                 f"Conversation:\n{context}\n\nUser evidence:\n{supplied}\n\nQuestion:\n{question}",
             )
         if user_evidence:

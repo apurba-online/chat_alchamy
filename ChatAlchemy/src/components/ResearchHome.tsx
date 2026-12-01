@@ -117,7 +117,7 @@ export function ResearchHome({
               <StatusPill health={health} healthError={healthError} />
             </div>
             <h1 className="max-w-4xl text-4xl font-semibold tracking-[-0.035em] text-slate-950 dark:text-white sm:text-5xl lg:text-6xl">Ask a biomedical question. See the evidence path, not just an answer.</h1>
-            <p className="mt-5 max-w-3xl text-base leading-7 text-slate-600 dark:text-slate-300 sm:text-lg">ChatAlchemy combines typed query planning, entity normalization, deterministic cross-source reasoning, claim verification, and live biomedical databases in one research workspace.</p>
+            <p className="mt-5 max-w-3xl text-base leading-7 text-slate-600 dark:text-slate-300 sm:text-lg">Bio Workspace combines typed query planning, entity normalization, deterministic cross-source reasoning, claim verification, and live biomedical databases in one research workspace.</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <button onClick={() => onStartChat()} className="group inline-flex items-center gap-2 rounded-xl bg-slate-950 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-slate-950/10 transition hover:-translate-y-0.5 hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100">Start research <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" /></button>
               <button onClick={onOpenDocuments} className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:-translate-y-0.5 hover:border-indigo-300 hover:text-indigo-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-indigo-700 dark:hover:text-indigo-300"><BookOpenText className="h-4 w-4" />Analyze papers</button>
@@ -169,7 +169,7 @@ export function ResearchHome({
         )}
 
         <section className="flex flex-col gap-3 border-t border-slate-200 py-6 text-xs leading-5 text-slate-500 dark:border-slate-800 dark:text-slate-400 sm:flex-row sm:items-start sm:justify-between">
-          <p className="max-w-3xl"><strong className="font-semibold text-slate-700 dark:text-slate-300">Research use only.</strong> ChatAlchemy is an evidence exploration system, not a diagnostic, prescribing, or clinical decision-support tool. Verify consequential conclusions against the linked primary sources.</p>
+          <p className="max-w-3xl"><strong className="font-semibold text-slate-700 dark:text-slate-300">Research use only.</strong> Bio Workspace is an evidence exploration system, not a diagnostic, prescribing, or clinical decision-support tool. Verify consequential conclusions against the linked primary sources.</p>
           <p className="shrink-0">No bundled pharmaceutical knowledge base</p>
         </section>
       </div>

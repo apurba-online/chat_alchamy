@@ -63,7 +63,7 @@ export function ResultsViewer({
         .slice(0, 10)
         .map(item => `- ${item.term}: ${item.supportCount} retrieved gene(s); mean Open Targets association score=${item.meanAssociationScore.toFixed(3)}; genes=${item.genes.join(', ')}`)
         .join('\n');
-      const context = `# Document Evidence Context\n\n${results.paperSummary ? `## Literature Summary\n${results.paperSummary}\n\n` : ''}## Live Evidence Analysis\n${results.explanation}\n\n## Genes\n${(results.genes || []).join(', ') || 'None'}\n\n## Shared disease evidence\n${diseaseSummary || 'No shared disease evidence summary'}\n\nThis context came from ChatAlchemy Document Lab and its live evidence workflow. The shared-disease section is a descriptive summary of retrieved Open Targets associations, not a statistical enrichment test.`;
+      const context = `# Document Evidence Context\n\n${results.paperSummary ? `## Literature Summary\n${results.paperSummary}\n\n` : ''}## Live Evidence Analysis\n${results.explanation}\n\n## Genes\n${(results.genes || []).join(', ') || 'None'}\n\n## Shared disease evidence\n${diseaseSummary || 'No shared disease evidence summary'}\n\nThis context came from Bio Workspace Document Lab and its live evidence workflow. The shared-disease section is a descriptive summary of retrieved Open Targets associations, not a statistical enrichment test.`;
       chat.analysisContext = {
         genes: results.genes || [],
         paperSummary: results.paperSummary || '',

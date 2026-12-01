@@ -80,7 +80,7 @@ export function ChatMessage({ message }: { message: Message; darkMode?: boolean 
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement('a');
     anchor.href = url;
-    anchor.download = `chatalchemy-evidence-${new Date().toISOString().replace(/[:.]/g, '-')}.json`;
+    anchor.download = `bio-workspace-evidence-${new Date().toISOString().replace(/[:.]/g, '-')}.json`;
     document.body.appendChild(anchor);
     anchor.click();
     anchor.remove();
@@ -112,7 +112,7 @@ export function ChatMessage({ message }: { message: Message; darkMode?: boolean 
             <FlaskConical className="h-4 w-4" />
           </span>
           <div className="leading-tight">
-            <div className="text-sm font-semibold text-slate-900 dark:text-white">ChatAlchemy</div>
+            <div className="text-sm font-semibold text-slate-900 dark:text-white">Bio Workspace</div>
             <div className="mt-0.5 text-[11px] text-slate-400">{routeLabel || 'Research response'}</div>
           </div>
         </div>

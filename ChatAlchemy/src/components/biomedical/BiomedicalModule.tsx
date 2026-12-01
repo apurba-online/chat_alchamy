@@ -107,7 +107,7 @@ export function BiomedicalModule({ onTransferToChat: _onTransferToChat }: Props)
     if (cyRef.current) {
       downloadBlob(
         cyRef.current.png({ full: true, scale: 2, output: 'blob' }),
-        'chatalchemy-biomedical-network.png',
+        'bio-workspace-biomedical-network.png',
       );
     }
   };

@@ -120,12 +120,12 @@ export function ChatHeader({
             onClearData={onClearData}
             darkMode={darkMode}
           />
-          <button onClick={onGoHome} className="group flex min-w-0 items-center gap-2.5 rounded-lg px-1 py-1 text-left">
+          <button onClick={onGoHome} aria-label="Bio Workspace home" className="group flex min-w-0 items-center gap-2.5 rounded-lg px-1 py-1 text-left">
             <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-sm shadow-indigo-500/20">
               <FlaskConical className="h-5 w-5" />
             </span>
             <span className="hidden min-w-0 sm:block">
-              <span className="block text-sm font-semibold tracking-tight text-slate-950 dark:text-white">ChatAlchemy</span>
+              <span className="block whitespace-nowrap text-sm font-semibold tracking-tight text-slate-950 dark:text-white">Bio Workspace</span>
               <span className="block text-[10px] font-medium uppercase tracking-[0.14em] text-slate-400">Evidence workspace</span>
             </span>
           </button>

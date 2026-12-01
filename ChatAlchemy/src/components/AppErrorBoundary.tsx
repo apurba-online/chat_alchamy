@@ -12,7 +12,7 @@ export class AppErrorBoundary extends Component<
   }
 
   public componentDidCatch(error: Error, errorInfo: ErrorInfo) {
-    console.error('ChatAlchemy uncaught application error', error, errorInfo);
+    console.error('Bio Workspace uncaught application error', error, errorInfo);
   }
 
   public render() {

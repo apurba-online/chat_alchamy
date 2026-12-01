@@ -110,7 +110,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="ChatAlchemy",
+    title="Bio Workspace",
     version="1.2.0",
     description="Evidence-first research workspace over live biomedical data sources.",
     lifespan=lifespan,
@@ -151,7 +151,7 @@ async def operational_guard(request: Request, call_next):
                 status_code = 503
                 return JSONResponse(
                     status_code=503,
-                    content={"detail": "ChatAlchemy is temporarily at capacity. Please retry shortly."},
+                    content={"detail": "Bio Workspace is temporarily at capacity. Please retry shortly."},
                     headers={"Retry-After": "1", "X-Request-ID": request_id},
                 )
 
@@ -182,7 +182,7 @@ async def operational_guard(request: Request, call_next):
 async def health():
     return {
         "status": "ok",
-        "system": "ChatAlchemy-Live",
+        "system": "Bio Workspace",
         "version": app.version,
         "environment": os.getenv("VERCEL_ENV") or "local",
         "deployment_commit": os.getenv("VERCEL_GIT_COMMIT_SHA"),
@@ -369,7 +369,7 @@ async def data_export_xlsx(table: TablePayload):
         payload = export_xlsx_bytes(table.headers, table.rows)
     except Exception as exc:
         raise HTTPException(status_code=422, detail=f"Could not create Excel export: {exc}") from exc
-    headers = {"Content-Disposition": 'attachment; filename="chatalchemy-results.xlsx"'}
+    headers = {"Content-Disposition": 'attachment; filename="bio-workspace-results.xlsx"'}
     return StreamingResponse(
         BytesIO(payload),
         media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",

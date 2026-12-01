@@ -25,7 +25,7 @@ export function DataTable({ headers, rows, caption }: Props) {
   const exportExcel = async () => {
     setExporting(true);
     try {
-      downloadBlob(await exportTableXlsx({ headers, rows, caption }), 'chatalchemy-results.xlsx');
+      downloadBlob(await exportTableXlsx({ headers, rows, caption }), 'bio-workspace-results.xlsx');
     } finally {
       setExporting(false);
     }

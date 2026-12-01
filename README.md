@@ -1,10 +1,10 @@
-# ChatAlchemy
+# Bio Workspace
 
-ChatAlchemy is an **evidence-first biomedical research workspace** for auditable reasoning over live biomedical databases. It combines typed query planning, entity normalization, deterministic cross-source operations, provenance/failure traces, evidence-relation analysis, claim-to-evidence link validation, and optional server-side language-model synthesis for questions that do not map to a supported structured evidence workflow.
+Bio Workspace is an **evidence-first biomedical research workspace** for auditable reasoning over live biomedical databases. It combines typed query planning, entity normalization, deterministic cross-source operations, provenance/failure traces, evidence-relation analysis, claim-to-evidence link validation, and optional server-side language-model synthesis for questions that do not map to a supported structured evidence workflow.
 
-ChatAlchemy does **not** maintain a bundled pharmaceutical knowledge base and does not expose provider credentials to the browser.
+Bio Workspace does **not** maintain a bundled pharmaceutical knowledge base and does not expose provider credentials to the browser.
 
-> Research use only. ChatAlchemy is not a diagnostic, prescribing, or clinical decision-support system.
+> Research use only. Bio Workspace is not a diagnostic, prescribing, or clinical decision-support system.
 
 ## What the application does
 
@@ -28,7 +28,7 @@ It also supports CSV/XLS/XLSX analysis and deterministic joins between user cand
 
 ## Core method
 
-Natural-language questions that match a supported structured task are converted into a typed `QueryPlan`. Source adapters query live APIs at request time and normalize returned records into a common `EvidenceItem` representation. ChatAlchemy then performs deterministic operations such as filtering, counting, or cross-source intersection when appropriate.
+Natural-language questions that match a supported structured task are converted into a typed `QueryPlan`. Source adapters query live APIs at request time and normalize returned records into a common `EvidenceItem` representation. Bio Workspace then performs deterministic operations such as filtering, counting, or cross-source intersection when appropriate.
 
 Every structured evidence response can retain source, record ID/URL, retrieval time, execution status, latency, and warnings. A complete source failure is kept distinct from a genuine successful zero-result query.
 

@@ -147,7 +147,7 @@ export default function App() {
         id: newId(),
         role: 'assistant',
         content:
-          'Welcome to **ChatAlchemy Research Workspace**. Ask a biomedical question, query live evidence, or combine an uploaded dataset with current drug, target, approval, and trial records.',
+          'Welcome to **Bio Workspace**. Ask a biomedical question, query live evidence, or combine an uploaded dataset with current drug, target, approval, and trial records.',
         timestamp: new Date(),
       },
     ];
@@ -362,7 +362,7 @@ export default function App() {
   return (
     <div className={`flex h-[100dvh] min-h-0 flex-col overflow-hidden ${darkMode ? 'dark' : ''}`}>
       <ChatHeader
-        chatName={currentChat?.name || 'ChatAlchemy'}
+        chatName={currentChat?.name || 'Bio Workspace'}
         chatId={currentChat?.id || null}
         loadedFiles={loadedFiles}
         onClearData={clearUploaded}
