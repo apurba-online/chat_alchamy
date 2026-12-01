@@ -1,5 +1,7 @@
 # Bio Workspace
 
+**Live app:** [bio-workspace.vercel.app](https://bio-workspace.vercel.app/)
+
 Bio Workspace is an **evidence-first biomedical research workspace** for auditable reasoning over live biomedical databases. It combines typed query planning, entity normalization, deterministic cross-source operations, provenance/failure traces, evidence-relation analysis, claim-to-evidence link validation, and optional server-side language-model synthesis for questions that do not map to a supported structured evidence workflow.
 
 Bio Workspace does **not** maintain a bundled pharmaceutical knowledge base and does not expose provider credentials to the browser.
